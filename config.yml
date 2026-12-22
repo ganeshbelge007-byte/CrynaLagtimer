@@ -1,0 +1,40 @@
+# CrynaClearLag - timer + entity cleanup configuration
+settings:
+  interval-seconds: 600
+  start-delay-seconds: 10
+  formatted: true
+  # Countdown events fired at these remaining seconds.
+  soundsAtIntervals:
+    enabled: true
+    intervals: [60, 30, 10, 3, 2, 1]
+  messagesAtIntervals:
+    enabled: true
+    intervals: [60, 30, 10, 3, 2, 1]
+  # External cleanup commands (run as console) to integrate with other plugins.
+  # Commands must start with /, e.g. '/CLEARLAG'. Leave empty to disable.
+  commands: []
+  # Extra console commands after native entity cleanup.
+  commandsOnEntityClear: []
+  entity-clear:
+    enabled: true
+    worlds: [] # empty = all worlds
+    dropped-items: true
+    experience-orbs: true
+    arrows: false
+    projectiles: false
+    boats-and-minecarts: false
+    remove-named-entities: false
+    protected-entity-names: []
+    excluded-worlds: []
+  updates:
+    notifications: false
+format:
+  seconds: 's'
+  second: 's'
+  minutes: 'm '
+  minute: 'm '
+  hours: 'h '
+  hour: 'h '
+  days: 'd '
+  day: 'd '
+  splitter: 'and '

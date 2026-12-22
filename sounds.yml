@@ -1,0 +1,26 @@
+sounds:
+  EVENT_INTERVAL_GLOBAL:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BELL
+    volume: 1.0
+    pitch: 1.0
+  EVENT_ENTITY_CLEAR:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BELL
+    volume: 1.0
+    pitch: 2.0
+  COMMAND_USER_VIEWINTERVAL:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BELL
+    volume: 1.0
+    pitch: 1.0
+  COMMAND_RELOAD:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BELL
+    volume: 1.0
+    pitch: 1.0
+  COMMAND_NOPERMISSION:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BIT
+    volume: 1.0
+    pitch: 1.0

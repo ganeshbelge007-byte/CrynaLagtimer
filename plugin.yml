@@ -1,0 +1,20 @@
+name: CrynaClearLag
+version: 1.0.0
+main: dev.cryna.clearlag.CrynaClearLag
+api-version: '1.21'
+author: Cryna
+softdepend: [PlaceholderAPI]
+commands:
+  crynaclear:
+    description: CrynaClearLag main command
+    aliases: [ccl, clt]
+    usage: /ccl help
+permissions:
+  crynaclear.admin:
+    default: op
+  crynaclear.reload:
+    default: op
+  crynaclear.interval:
+    default: true
+  crynaclear.clear:
+    default: op

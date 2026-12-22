@@ -1,0 +1,87 @@
+stripConsole: false
+messages:
+  prefix: "<gradient:#22c55e:#06b6d4><bold>CrynaClearLag</bold></gradient>"
+  EVENT_INTERVAL_GLOBAL:
+    chatMessage:
+      enabled: true
+      centered: false
+      content: ["", "{PREFIX} <white>Ground items will be cleared in <yellow>{0}</yellow>!", ""]
+    actionbar:
+      enabled: true
+      content: "{PREFIX} <white>Cleanup in <yellow>{0}</yellow>!"
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: "{PREFIX}"
+      subtitleContent: "<white>Cleanup in <yellow>{0}</yellow>!"
+  EVENT_ENTITY_CLEAR:
+    chatMessage:
+      enabled: true
+      centered: false
+      content: ["", "{PREFIX} <green>Cleanup complete! Removed <yellow>{0}</yellow> entities.", ""]
+    actionbar:
+      enabled: true
+      content: "{PREFIX} <green>Cleanup complete!"
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: "{PREFIX}"
+      subtitleContent: "<green>Cleanup complete!"
+  COMMAND_USER_VIEWINTERVAL:
+    chatMessage:
+      enabled: true
+      centered: false
+      content: ["{PREFIX} <white>Next cleanup in <yellow>{0}</yellow>."]
+    actionbar:
+      enabled: false
+      content: "{PREFIX} <white>Next cleanup in <yellow>{0}</yellow>."
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: "{PREFIX}"
+      subtitleContent: "<white>Next cleanup in <yellow>{0}</yellow>."
+  COMMAND_RELOAD:
+    chatMessage:
+      enabled: true
+      centered: false
+      content: ["{PREFIX} <green>Configuration reloaded in <yellow>{0}ms</yellow>."]
+    actionbar:
+      enabled: false
+      content: ""
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: "{PREFIX}"
+      subtitleContent: "<green>Configuration reloaded."
+  COMMAND_NOPERMISSION:
+    chatMessage:
+      enabled: true
+      centered: false
+      content: ["{PREFIX} <red>You do not have permission."]
+    actionbar:
+      enabled: false
+      content: ""
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: "{PREFIX}"
+      subtitleContent: "<red>No permission."
+  COMMAND_HELP:
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+        - "<gradient:#22c55e:#06b6d4><bold>CrynaClearLag</bold></gradient> <gray>Commands"
+        - "<yellow>/ccl</yellow> <white>- Help"
+        - "<yellow>/ccl interval</yellow> <white>- View next cleanup"
+        - "<yellow>/ccl clear</yellow> <white>- Run cleanup"
+        - "<yellow>/ccl reload</yellow> <white>- Reload files"
+        - "<yellow>/ccl version</yellow> <white>- Plugin version"
+    actionbar:
+      enabled: false
+      content: ""
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: ""
+      subtitleContent: ""
